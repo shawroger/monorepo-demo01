@@ -1,2 +1,2 @@
-const duyia = "duyi";
-console.log(duyia);
+const duyi = "duyi";
+console.log(duyi);
