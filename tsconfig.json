@@ -1,10 +1,11 @@
+// tsconfig.json
 {
   "compilerOptions": {
     "baseUrl": ".",
     "module": "esnext",
     "target": "esnext",
-    "types": [],
-    "lib": ["esnext"],
+    "types": ["vitest/globals", "@vitest/browser/matchers"],
+    "lib": ["esnext", "DOM"],
     "sourceMap": true,
     "declaration": true,
     "declarationMap": true,
