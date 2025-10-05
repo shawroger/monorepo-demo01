@@ -44,7 +44,6 @@ async function getRollupConfig(root) {
       vue({
         template: {
           compilerOptions: {
-            // 自定义转换函数，在生成 AST 时移除特定属性
             nodeTransforms: [
               node => {
                 if (node.type === 1 /* NodeTypes.ELEMENT */) {
@@ -81,7 +80,6 @@ async function getRollupConfig(root) {
     output.push(outputItem);
   }
   rollupOptions.output = output;
-  // watch options
   rollupOptions.watch = {
     include: path.resolve(root, "src/**"),
     exclude: path.resolve(root, "node_modules/**"),
